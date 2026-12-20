@@ -1,0 +1,9 @@
+node_modules/
+.tmp/
+shots/
+dist/
+deliverables/ppt/
+live_index.html
+deploy_check.html
+*.log
+.DS_Store
