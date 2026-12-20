@@ -3,6 +3,7 @@ node_modules/
 shots/
 dist/
 deliverables/ppt/
+deliverables/*.zip
 live_index.html
 deploy_check.html
 *.log
